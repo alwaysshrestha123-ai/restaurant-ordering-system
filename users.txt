@@ -1,0 +1,4 @@
+U001,admin,admin123,Admin
+U002,staff1,staff123,Staff
+U003,customer1,customer123,Customer
+U004,customer2,customer123,Customer

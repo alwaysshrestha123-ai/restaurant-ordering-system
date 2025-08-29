@@ -1,0 +1,8 @@
+I001,Garlic Bread,Starter,4.50,Available
+I002,Caesar Salad,Starter,6.00,Available
+I003,Spaghetti Bolognese,Main,12.50,Available
+I004,Grilled Salmon,Main,16.00,Available
+I005,Chocolate Cake,Dessert,5.50,Available
+I006,Ice Cream,Dessert,4.00,Available
+I007,Coffee,Beverage,3.00,Available
+I008,Orange Juice,Beverage,3.50,Available
